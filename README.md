@@ -178,5 +178,16 @@ erDiagram
 
 ---
 
-## 📜 License
-Developed for **ITSimplera Full-Stack Web Development Internship**. Distributed under the MIT License.
+## Screenshots
+<img width="1513" height="928" alt="Screenshot 2026-08-08 134230" src="https://github.com/user-attachments/assets/a841c3dc-8083-4fde-92c0-87a490b394a0" />
+<img width="1894" height="941" alt="Screenshot 2026-08-08 134313" src="https://github.com/user-attachments/assets/6e309d4d-87ea-40bb-89a6-512d00b88f05" />
+<img width="1894" height="842" alt="Screenshot 2026-08-08 134359" src="https://github.com/user-attachments/assets/4d850828-7eba-4913-958b-fd2e1b3affa8" />
+<img width="1539" height="870" alt="Screenshot 2026-08-08 134459" src="https://github.com/user-attachments/assets/b0bd457a-d831-493b-9da9-44eadd722a50" />
+<img width="1729" height="863" alt="Screenshot 2026-08-08 134548" src="https://github.com/user-attachments/assets/4dba925b-b501-426a-a538-3c6821cfc7dd" />
+<img width="1816" height="601" alt="Screenshot 2026-08-08 134136" src="https://github.com/user-attachments/assets/7c24878b-c155-400e-bc79-d36405d16f1a" />
+<img width="1815" height="601" alt="Screenshot 2026-08-08 134115" src="https://github.com/user-attachments/assets/e18751fb-8ce1-4e4a-8735-240fb8146791" />
+<img width="1822" height="742" alt="Screenshot 2026-08-08 134052" src="https://github.com/user-attachments/assets/770fb3c2-c0d6-457e-b799-3ea1e67b78d5" />
+<img width="1818" height="712" alt="Screenshot 2026-08-08 134023" src="https://github.com/user-attachments/assets/5a2b5d58-5421-4562-9e9b-22ef8e0bca82" />
+
+
+
